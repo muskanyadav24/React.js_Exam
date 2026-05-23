@@ -1,16 +1,74 @@
-# React + Vite
+# RecipeBook App 🍳
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive React application for managing your favourite recipes. Built with Vite, React, Redux, and JSON Server.
 
-Currently, two official plugins are available:
+## Features ✨
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Authentication System:** Secure login and registration flow (using `localStorage`).
+- **Recipe Management:** Create, read, update, and delete (CRUD) recipes.
+- **Filtering & Sorting:** Filter recipes by Category and Dietary preference, and sort by date or name.
+- **Modern UI:** Premium dark mode aesthetic with smooth animations and responsive design.
+- **State Management:** Powered by Redux and Redux Thunk for asynchronous actions.
+- **Mock Backend:** Uses `json-server` to mock a REST API for recipe data.
 
-## React Compiler
+## Tech Stack 🛠️
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend Framework:** React (bootstrapped with Vite)
+- **State Management:** Redux & Redux Thunk
+- **Routing:** React Router v6
+- **Styling:** Vanilla CSS (Custom Design System) + Bootstrap (Grid & Utilities)
+- **Mock Backend:** JSON Server
 
-## Expanding the ESLint configuration
+## Prerequisites 📦
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
+
+## Getting Started 🚀
+
+Follow these steps to run the project locally. You will need to start both the React frontend and the JSON Server backend.
+
+### 1. Install Dependencies
+
+```bash
+npm install
+```
+
+### 2. Start the Backend (JSON Server)
+
+Open a terminal and run the following command to start the mock database on `http://localhost:3001`:
+
+```bash
+npm run server
+```
+
+### 3. Start the Frontend (Vite)
+
+Open a **second terminal window** and run the following command to start the React app:
+
+```bash
+npm run dev
+```
+
+The app will be available at `http://localhost:5173`.
+
+## Usage 💡
+
+1. **Register:** Create a new account on the registration page.
+2. **Login:** Use your newly created credentials to log in.
+   *(Note: You can also use the pre-configured accounts: `admin` / `password123` or `chef` / `recipe456`)*
+3. **Explore:** Browse recipes, add your own, or edit/delete them.
+
+## Project Structure 📂
+
+```
+src/
+├── components/      # React components (Navbar, Login, RecipeList, etc.)
+├── store/           # Redux store, actions, and reducers
+├── App.jsx          # Root component and Routes
+├── main.jsx         # Application entry point
+├── index.css        # Global styles and custom design system
+└── ...
+```
+
+---
+Built with ❤️ using React & Redux.
