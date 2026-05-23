@@ -1,0 +1,67 @@
+{
+  "recipes": [
+    {
+      "id": "1",
+      "title": "Pasta Carbonara",
+      "description": "A classic Italian pasta dish made with eggs, cheese, pancetta, and pepper.",
+      "ingredients": "400g spaghetti, 200g pancetta, 4 eggs, 100g Parmesan, salt, black pepper",
+      "category": "Italian",
+      "diet": "Non-Veg",
+      "date": "2024-01-10"
+    },
+    {
+      "id": "2",
+      "title": "Avocado Toast",
+      "description": "Simple and nutritious breakfast with creamy avocado on toasted sourdough.",
+      "ingredients": "2 slices sourdough bread, 1 ripe avocado, lemon juice, red pepper flakes, salt",
+      "category": "Breakfast",
+      "diet": "Vegan",
+      "date": "2024-02-15"
+    },
+    {
+      "id": "3",
+      "title": "Chicken Tikka Masala",
+      "description": "Tender chicken in a rich, spiced tomato-cream sauce — a beloved curry dish.",
+      "ingredients": "500g chicken breast, 200ml cream, 400g tinned tomatoes, onion, garlic, ginger, spices",
+      "category": "Dinner",
+      "diet": "Non-Veg",
+      "date": "2024-03-05"
+    },
+    {
+      "id": "4",
+      "title": "Caesar Salad",
+      "description": "Crisp romaine lettuce with tangy Caesar dressing, croutons and Parmesan shavings.",
+      "ingredients": "Romaine lettuce, Caesar dressing, croutons, Parmesan cheese, lemon",
+      "category": "Lunch",
+      "diet": "Vegetarian",
+      "date": "2024-03-20"
+    },
+    {
+      "id": "5",
+      "title": "Chocolate Lava Cake",
+      "description": "Decadent chocolate cake with a warm, gooey molten centre.",
+      "ingredients": "200g dark chocolate, 100g butter, 4 eggs, 100g sugar, 50g flour",
+      "category": "Dessert",
+      "diet": "Vegetarian",
+      "date": "2024-04-01"
+    },
+    {
+      "id": "6",
+      "title": "Hummus with Pita",
+      "description": "Creamy chickpea hummus served with warm pita bread and olive oil.",
+      "ingredients": "400g chickpeas, tahini, lemon juice, garlic, olive oil, paprika, pita bread",
+      "category": "Snack",
+      "diet": "Vegan",
+      "date": "2024-04-12"
+    },
+    {
+      "id": "8ffe2d6c-de46-4ce7-b532-da402c620291",
+      "title": "meggi",
+      "description": "Meggi",
+      "ingredients": "Meggi",
+      "category": "Dinner",
+      "diet": "Non-Veg",
+      "date": "2026-05-23"
+    }
+  ]
+}
